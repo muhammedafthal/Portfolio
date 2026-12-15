@@ -12,7 +12,7 @@ export const Hero = ({ onOpenResume }) => {
         <div className="hero-vertical-bar">
           <span className="vertical-label">2026</span>
           <span className="vertical-line"></span>
-          <span className="vertical-year">Software Developer</span>
+          <span className="vertical-year">Aspiring Applied AI Engineer</span>
         </div>
 
         {/* Main Content Area */}
@@ -41,14 +41,15 @@ export const Hero = ({ onOpenResume }) => {
             <h1 className="hero-greeting">Hello'</h1>
             <p className="hero-identity-line">
               <span className="dash-indicator">—</span> It's{" "}
-              <strong>MUHAMMED AFTHAL K</strong>, A Software developer
+              <strong>MUHAMMED AFTHAL K</strong>, Aspiring Applied AI Engineer
             </p>
           </ScrollReveal>
           {/* Quick Description & Action CTAs */}
           <ScrollReveal delay={200} className="hero-bio-block">
             <p className="hero-lead-text">
-              I specialize in building practical, scalable web applications,
-              robust backend APIs, and modern digital software experiences.
+              I build practical, production-ready AI applications—combining LLM
+              integrations, RAG pipelines, and intelligent automation with
+              scalable backend APIs.
             </p>
             <div className="hero-actions-row">
               <Button
